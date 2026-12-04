@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <h1>Weather App</h1>
+      <p class="subtitle">Consulta una o varias ciudades separadas por coma con Open-Meteo</p>
+
+      <form id="weather-form" class="search-form" novalidate>
+        <input
+          type="text"
+          id="city-input"
+          placeholder="Ej. Bogotá, Madrid, Lima..."
+          minlength="2"
+          maxlength="500"
+          autocomplete="off"
+          required
+        />
+        <button type="submit" id="search-button">Buscar</button>
+      </form>
+
+      <p id="status-message" class="status hidden" aria-live="polite"></p>
+
+      <div id="weather-results" class="results hidden"></div>
+    </section>
+  </main>
+
+  <script src="/static/js/script.js"></script>
+</body>
+</html>
